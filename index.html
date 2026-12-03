@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Line Only — The Late-for-Work Excuse</title>
+<style>
+/* Hallmark stamp: playful editorial, one idea per screen — the line itself, set big. */
+:root {
+  --paper: #fdf6e9;
+  --ink: #23201a;
+  --muted: #6b6252;
+  --accent: #c2410c;
+  --card: #fffdf7;
+  --border: #e5dcc8;
+  --radius: 18px;
+  --font-body: Georgia, "Times New Roman", serif;
+  --font-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+html, body { overflow-x: clip; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+  box-sizing: border-box;
+}
+main {
+  max-width: 720px;
+  width: 100%;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: clamp(28px, 6vw, 56px);
+  box-sizing: border-box;
+  box-shadow: 0 10px 30px rgba(35, 32, 26, 0.08);
+}
+p.kicker {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 20px;
+}
+blockquote {
+  margin: 0;
+  font-size: clamp(26px, 4.5vw, 40px);
+  line-height: 1.3;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+blockquote em { font-style: normal; color: var(--accent); }
+footer {
+  margin-top: 28px;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--muted);
+}
+footer a { color: var(--accent); }
+footer a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none; animation: none; }
+}
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">The excuse, delivered straight-faced at the office door:</p>
+  <blockquote>&ldquo;Sorry I&rsquo;m late &mdash; a swan blocked the car park and held my car hostage until I paid the toll in <em>sandwich</em>.&rdquo;</blockquote>
+  <footer>One line, 103 characters. An entry for make.fun&rsquo;s <a href="https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40">One Line Only: The Late-for-Work Excuse Contest</a>.</footer>
+</main>
+</body>
+</html>
